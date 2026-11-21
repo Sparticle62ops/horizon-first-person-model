@@ -1,0 +1,15 @@
+id = "first_person_model"
+name = "First-person Model"
+version = "1.0.0"
+description = "Renders your actual body in first person, with vanilla hands and offsets."
+authors = ["tr7zw", "sparticle"]
+license = "MIT"
+homepage = "https://github.com/Sparticle62ops/horizon-first-person-model"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "f00125f61f794aaa3d4e950d301f353b35b6ee3d"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
